@@ -7,19 +7,19 @@ class Chatcli < Formula
   desc "Command-line interface for interacting with multiple LLM providers"
   homepage "https://chatcli.edilsonfreitas.com"
   license "Apache-2.0"
-  version "1.240.1"
+  version "1.241.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/diillson/chatcli/releases/download/v#{version}/chatcli-darwin-arm64"
-      sha256 "fa24f067391771061fedf2ea45a5671c1a39a4551e59016025e2094f91c7b1b0"
+      sha256 "373935ad54614c2c2ee936e5daf23afd34a3c0c564019be442aa880ce473dfbb"
 
       def install
         bin.install "chatcli-darwin-arm64" => "chatcli"
       end
     elsif Hardware::CPU.intel?
       url "https://github.com/diillson/chatcli/releases/download/v#{version}/chatcli-darwin-amd64"
-      sha256 "4e7359659de9dbe9760c655f7b958899b1c2435f8b8f4b91cda5b2512444459f"
+      sha256 "968d1cbf9b6ea902297d15621448286e56dfb354ad1efb03f8ad6e09ac225ba3"
 
       def install
         bin.install "chatcli-darwin-amd64" => "chatcli"
@@ -30,7 +30,7 @@ class Chatcli < Formula
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/diillson/chatcli/releases/download/v#{version}/chatcli-linux-amd64"
-      sha256 "a04d61ea9fef76ef4673aedb1df0ad289b215d4435b32abc79405b4cdfa9e7cf"
+      sha256 "b637f22581c734e9921314d7389ec612b439cfbb05698c39658b48bb2790db4b"
 
       def install
         bin.install "chatcli-linux-amd64" => "chatcli"
